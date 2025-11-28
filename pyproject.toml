@@ -1,0 +1,12 @@
+[project]
+name = "locust-hands-on"
+version = "0.1.0"
+description = "Hands-on on Locust framework for load testing of web applications"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "fastapi>=0.119.0",
+    "locust>=2.25.0",
+    "pyyaml>=6.0.3",
+    "uvicorn>=0.33.0",
+]
